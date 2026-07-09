@@ -6,6 +6,12 @@ This document records all notable changes to djoser.
 This project adheres to `Semantic Versioning <http://semver.org/>`_.
 
 ---------------------
+`2.3.4`_ (2026-07-09)
+---------------------
+
+* allow installing with ``social-auth-app-django`` 6.x
+
+---------------------
 `2.3.3`_ (2025-07-13)
 ---------------------
 
@@ -477,3 +483,4 @@ few bugfixes / documentation updates. List of changes:
 .. _2.3.1: https://github.com/sunscrapers/djoser/compare/2.3.0...2.3.1
 .. _2.3.2: https://github.com/sunscrapers/djoser/compare/2.3.1...2.3.2
 .. _2.3.3: https://github.com/sunscrapers/djoser/compare/2.3.2...2.3.3
+.. _2.3.4: https://github.com/EDIMA-solutions/djoser/compare/2.3.3...2.3.4-social-auth6
